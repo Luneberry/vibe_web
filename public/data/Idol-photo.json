@@ -1,0 +1,8 @@
+{
+  "id": "Idol-photo",
+  "title": "아이돌 인생네컷",
+  "description": "아이돌과 함께하는 웹캠 포토부스. 네온 핑크 & 민트 글리터 파티클.",
+  "url": "https://junghyri0810.github.io/idol-lifecut/idol-lifecut-mvp-v43.html",
+  "stack": ["HTML", "CSS", "JavaScript"],
+  "code": "projects/Idol-photo/main.js"
+}
